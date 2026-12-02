@@ -1,7 +1,7 @@
 {
   "name": "kursweg-jiggo",
   "displayName": "Kursweg mit Jiggo",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Jiggo begleitet dich direkt im Claude-Chat bei Weiterbildung und Umschulung: aktuelle Kursweg-Kursdaten suchen, Kursdetails ansehen und Kurse vergleichen.",
   "author": {
     "name": "Leading Business Solution Kayir GmbH",
@@ -9,7 +9,7 @@
     "url": "https://kursweg.de"
   },
   "homepage": "https://kursweg.de/claude",
-  "icon": "./jiggo-brille.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://kursweg.de/claude",
   "supportUrl": "https://kursweg.de/kontakt",
   "privacyPolicyUrl": "https://kursweg.de/claude/datenschutz",

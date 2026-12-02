@@ -18,6 +18,14 @@ Wenn Kursweg bereits verbunden ist, verwende diese bestehende Verbindung. Das Pl
 
 Claude führt die Beratung mit den Anweisungen dieses Plugins und den von Kursweg abgerufenen Kursdaten. Das ist nicht dieselbe KI-Sitzung wie der Jiggo-Chat auf der Website. Private Website-Verläufe und eine Website-Anmeldung werden nicht übernommen. Die zusätzliche Originaloberfläche wird nur auf ausdrücklichen Wunsch geöffnet. Für Originalchecks und freiwillige Anfragen führt das Plugin zu den passenden Kursweg-Seiten; die Person gibt ihre Angaben und Bestätigungen dort selbst ein. Das Plugin bucht keine Kurse und verarbeitet keine Zahlungen.
 
+## Drei Beispiele
+
+- „Jiggo, suche zwei Python-Weiterbildungen für Einsteiger und zeige die Kurskarten.“
+- „Zeige die Details des ersten Kurses: Inhalte, Voraussetzungen und Abschluss.“
+- „Vergleiche die beiden gefundenen Kurse nach Dauer, Inhalten und Abschluss. Was bleibt offen?“
+
+Kosten und Startangaben werden von den aktuellen Katalogwerkzeugen nicht mitgeliefert. Im verlinkten Kursprofil können weitere Angaben stehen.
+
 ## Daten und Voraussetzungen
 
 Die Kurswerkzeuge erhalten die auf das Suchziel reduzierte Anfrage oder die Kennungen ausgewählter Kurse. Der Skill weist Claude an, keine privaten Hauptchat-Verläufe, Dateien, Kontaktdaten oder Zugangsdaten an diese Werkzeuge zu übergeben. Gespräche in Claude unterliegen Claudes Verarbeitung und Kontoeinstellungen. Aufrufe des Kursweg-Connectors werden von Kursweg verarbeitet; die tatsächlichen Speicher- und Datenschutzregeln stehen in der [Datenschutzerklärung für die Claude-Anbindung](https://kursweg.de/claude/datenschutz). Es wird keine Speicherfreiheit zugesagt.
