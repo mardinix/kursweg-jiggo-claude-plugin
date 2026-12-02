@@ -1,0 +1,43 @@
+Kursweg-Plugin-Nutzungslizenz, Version 1.0
+
+Copyright (c) 2026 Leading Business Solution Kayir GmbH
+Kursweg Team, kontakt@kursweg.de
+
+1. Umfang
+
+Diese Lizenz gilt ausschließlich für die Dateien des Pluginpakets
+"Kursweg mit Jiggo" mit der Kennung "kursweg-jiggo". Sie gilt nicht für
+die Kursweg-Plattform, deren übrige Quelltexte, APIs oder Kursdaten.
+
+2. Gestattete Nutzung
+
+Die Rechteinhaberin gestattet, dieses Pluginpaket für die eigene private
+oder geschäftliche Nutzung in unterstützten Claude-Anwendungen zu
+installieren, die dafür erforderlichen Kopien anzulegen und die enthaltenen
+Anweisungen durch Claude verarbeiten zu lassen. Anthropic und die für den
+Claude-Pluginvertrieb eingesetzten Plattformen dürfen das unveränderte
+Paket für Prüfung, Bereitstellung, Installation und Aktualisierung des
+Plugins vervielfältigen und an dessen Nutzer übermitteln.
+
+3. Darstellung von Jiggo
+
+Das mitgelieferte Jiggo-Symbol darf zur Kennzeichnung dieses Plugins und
+seiner Einträge in den zugehörigen Plugin-Verzeichnissen angezeigt werden.
+Eine allgemeine Nutzung der Kursweg- oder Jiggo-Kennzeichen wird damit
+nicht eingeräumt.
+
+4. Vorbehaltene Rechte
+
+Weitergehende Rechte, insbesondere die eigenständige Veröffentlichung
+veränderter Fassungen oder der Verkauf dieses Pakets, werden nicht
+eingeräumt, soweit nicht zwingendes Recht oder eine gesonderte Vereinbarung
+etwas anderes vorsehen. Urheberrechts- und Lizenzhinweise bleiben erhalten.
+Alle übrigen Rechte sind vorbehalten.
+
+5. Verbundene Dienste
+
+Für Claude und die verbundenen Kursweg-Dienste gelten deren jeweilige
+Bedingungen und Datenschutzhinweise. Diese Paketlizenz erteilt keine
+Zugangsrechte zu nichtöffentlichen Diensten oder Daten.
+
+Kontakt für weitergehende Nutzungsrechte: kontakt@kursweg.de

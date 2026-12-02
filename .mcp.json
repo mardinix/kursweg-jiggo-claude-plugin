@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kursweg": {
+      "type": "http",
+      "url": "https://kursweg.de/api/claude/mcp"
+    }
+  }
+}
